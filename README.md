@@ -1,6 +1,6 @@
-# ENERGIZE — Employment Application Form System
+# AUTOMATION — Employment Application Form System
 
-A production-ready Node.js web application that lets candidates fill out a multi-step employment application form online. When submitted, the server generates a professional PDF matching the ENERGIZE application template and emails it to the HR department.
+A production-ready Node.js web application that lets candidates fill out a multi-step employment application form online. When submitted, the server generates a professional PDF matching the AUTOMATION application template and emails it to the HR department.
 
 ## Features
 
@@ -15,7 +15,7 @@ A production-ready Node.js web application that lets candidates fill out a multi
 ## Folder Structure
 
 ```
-energize-form/
+automation-form/
 ├── server.js            Express server, routes, multer
 ├── generatePDF.js       Puppeteer PDF generation
 ├── pdfTemplate.js       HTML template for the PDF
@@ -36,8 +36,8 @@ energize-form/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/energize-form.git
-cd energize-form
+git clone https://github.com/your-username/automation-form.git
+cd automation-form
 ```
 
 ### 2. Install dependencies
@@ -80,7 +80,7 @@ We use Resend to send emails reliably. You need a free Resend account and an API
 1. Go to [https://resend.com](https://resend.com) and sign up.
 2. In the dashboard, click on **API Keys** in the left sidebar.
 3. Click **Create API Key**.
-4. Give it a name like `Energize HR Portal` and assign it "Full Access" or "Sending access".
+4. Give it a name like `Automation HR Portal` and assign it "Full Access" or "Sending access".
 5. Copy the generated API string (e.g., `re_xxxxxxxxx`).
 6. Paste it into your `.env` file as `RESEND_API_KEY`.
 
@@ -101,7 +101,7 @@ To store applicant data securely, we use MongoDB. You need a free MongoDB Atlas 
 7. Copy the connection string provided. It will look something like this:
    `mongodb+srv://<username>:<password>@cluster0.xxxxx.mongodb.net/?retryWrites=true&w=majority`
 8. Paste it into your `.env` file as `MONGODB_URI`.
-9. **CRITICAL:** Replace `<username>` and `<password>` in the connection string with the user credentials you created in Step 3. Add a database name (like `energize_db`) before the `?` if you wish.
+9. **CRITICAL:** Replace `<username>` and `<password>` in the connection string with the user credentials you created in Step 3. Add a database name (like `automation_db`) before the `?` if you wish.
 
 ---
 
@@ -125,7 +125,7 @@ Restart the server for changes to take effect.
 git init
 git add .
 git commit -m "Initial commit"
-git remote add origin https://github.com/your-username/energize-form.git
+git remote add origin https://github.com/your-username/automation-form.git
 git push -u origin main
 ```
 

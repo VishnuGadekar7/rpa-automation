@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ENERGIZE — Employment Application</title>
-  <meta name="description" content="Apply for a position at ENERGIZE. Fill out our employment application form online.">
+  <title>AUTOMATION — Employment Application</title>
+  <meta name="description" content="Apply for a position at AUTOMATION. Fill out our employment application form online.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Serif+Display&display=swap" rel="stylesheet">
@@ -398,7 +398,7 @@
 
 <!-- ═══════════════════════════════════════ HEADER ═══ -->
 <header class="app-header">
-  <h1>ENERGIZE</h1>
+  <h1>AUTOMATION</h1>
   <p>Employment Application Form</p>
 </header>
 
@@ -793,7 +793,7 @@
 <div class="result-screen success" id="successScreen">
   <div class="result-icon">✓</div>
   <h2>Application Submitted!</h2>
-  <p>Thank you for applying to ENERGIZE. Our HR team will review your application and contact you shortly.</p>
+  <p>Thank you for applying to AUTOMATION. Our HR team will review your application and contact you shortly.</p>
   <button class="btn btn-primary" onclick="location.reload()">Submit Another Application</button>
 </div>
 <div class="result-screen error" id="errorScreen">
@@ -1014,7 +1014,7 @@
       fd.append('training', JSON.stringify(collectTraining()));
       fd.append('employment', JSON.stringify(collectEmployment()));
 
-      const res = await fetch('https://energize-form.onrender.com/submit', { method: 'POST', body: fd });
+      const res = await fetch('http://localhost:3000/submit', { method: 'POST', body: fd });
       const data = await res.json();
 
       if (data.success) {

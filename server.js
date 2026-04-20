@@ -142,5 +142,5 @@ app.use((err, req, res, next) => {
 
 // ── Start server ───────────────────────────────────────
 app.listen(PORT, () => {
-  console.log(`🚀 Energize server running at http://localhost:${PORT}`);
+  console.log(`🚀 Automation server running at http://localhost:${PORT}`);
 });

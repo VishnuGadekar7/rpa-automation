@@ -23,9 +23,7 @@ async function generatePDF(data, photoPath) {
         '--disable-setuid-sandbox',
         '--disable-dev-shm-usage',
         '--disable-gpu',
-        '--no-first-run',
-        '--no-zygote',
-        '--single-process'
+        '--no-first-run'
       ],
       timeout: 60000 // 60 seconds to launch
     });

@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 /**
- * Build the full HTML string for the ENERGIZE employment application PDF.
+ * Build the full HTML string for the AUTOMATION employment application PDF.
  * @param {Object} d   – form data fields
  * @param {string|null} photoPath – absolute path to uploaded photo (or null)
  * @returns {string} complete HTML document
@@ -125,7 +125,7 @@ function buildTemplate(d, photoPath) {
   <div class="page">
     <div class="header">
       <div>
-        <h1>ENERGIZE</h1>
+        <h1>AUTOMATION</h1>
         <div class="subtitle">Employment Application Form</div>
       </div>
       <div style="text-align:right;font-size:11px;">
@@ -214,7 +214,7 @@ function buildTemplate(d, photoPath) {
   const page2 = `
   <div class="page">
     <div class="header">
-      <div><h1>ENERGIZE</h1><div class="subtitle">Employment Application Form</div></div>
+      <div><h1>AUTOMATION</h1><div class="subtitle">Employment Application Form</div></div>
       <div style="text-align:right;font-size:11px;">Page 2</div>
     </div>
 
@@ -250,7 +250,7 @@ function buildTemplate(d, photoPath) {
   const page3 = `
   <div class="page">
     <div class="header">
-      <div><h1>ENERGIZE</h1><div class="subtitle">Employment Application Form</div></div>
+      <div><h1>AUTOMATION</h1><div class="subtitle">Employment Application Form</div></div>
       <div style="text-align:right;font-size:11px;">Page 3</div>
     </div>
 
@@ -312,7 +312,7 @@ function buildTemplate(d, photoPath) {
   const page4 = `
   <div class="page">
     <div class="header">
-      <div><h1>ENERGIZE</h1><div class="subtitle">Employment Application Form</div></div>
+      <div><h1>AUTOMATION</h1><div class="subtitle">Employment Application Form</div></div>
       <div style="text-align:right;font-size:11px;">Page 4</div>
     </div>
 

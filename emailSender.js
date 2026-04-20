@@ -35,7 +35,7 @@ async function sendEmail(pdfBuffer, formData) {
     <div style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; max-width: 600px; margin: 0 auto;">
       <div style="background-color: #1a6b4a; padding: 24px 32px; border-radius: 8px 8px 0 0;">
         <h1 style="color: #ffffff; margin: 0; font-size: 22px;">New Employment Application</h1>
-        <p style="color: #c8e6d5; margin: 6px 0 0; font-size: 14px;">Energize HR Portal</p>
+        <p style="color: #c8e6d5; margin: 6px 0 0; font-size: 14px;">Automation HR Portal</p>
       </div>
 
       <div style="background: #ffffff; border: 1px solid #e0e0e0; border-top: none; padding: 28px 32px; border-radius: 0 0 8px 8px;">
@@ -81,7 +81,7 @@ async function sendEmail(pdfBuffer, formData) {
         <hr style="border: none; border-top: 1px solid #e8e8e8; margin: 24px 0;">
 
         <p style="color: #999; font-size: 12px; margin-bottom: 0;">
-          This is an automated email from the Energize HR Portal. Do not reply to this email.
+          This is an automated email from the Automation HR Portal. Do not reply to this email.
         </p>
       </div>
     </div>
@@ -89,7 +89,7 @@ async function sendEmail(pdfBuffer, formData) {
 
   try {
     const { data, error } = await resend.emails.send({
-      from: 'Energize HR Portal <onboarding@resend.dev>', // Resend provides this test email out of the box
+      from: 'Automation HR Portal <onboarding@resend.dev>', // Resend provides this test email out of the box
       to: process.env.HR_EMAIL, // Send to the HR email from your Render Environment Variables
       subject: `New Employment Application — ${fullName} for ${position}`,
       html: htmlBody,

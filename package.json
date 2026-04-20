@@ -1,7 +1,7 @@
 {
-  "name": "energize-form-backend",
+  "name": "automation-form-backend",
   "version": "1.0.0",
-  "description": "ENERGIZE Employment Application Form System — Collects applications, generates PDF, emails to HR",
+  "description": "AUTOMATION Employment Application Form System — Collects applications, generates PDF, emails to HR",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -24,7 +24,7 @@
     "socks": "^2.8.7"
   },
   "keywords": [
-    "energize",
+    "automation",
     "employment",
     "application",
     "form",
